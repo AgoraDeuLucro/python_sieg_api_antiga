@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.py
+py_sieg_antiga/__init__.py
+py_sieg_antiga/wrapper.py
+py_sieg_antiga.egg-info/PKG-INFO
+py_sieg_antiga.egg-info/SOURCES.txt
+py_sieg_antiga.egg-info/dependency_links.txt
+py_sieg_antiga.egg-info/requires.txt
+py_sieg_antiga.egg-info/top_level.txt

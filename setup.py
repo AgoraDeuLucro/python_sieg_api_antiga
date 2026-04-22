@@ -4,7 +4,7 @@ with open("README.md", "r") as arq:
     readme = arq.read()
 
 setup(name='py_sieg_antiga',
-    version='0.0.2',
+    version='0.0.3',
     license='MIT License',
     author='Yuri Gomes',
     long_description=readme,
@@ -12,5 +12,5 @@ setup(name='py_sieg_antiga',
     author_email='yurialdegomes@gmail.com',
     keywords='sieg',
     description=u'Wrapper não oficial do Sieg',
-    packages=['py_sieg_antigo'],
+    packages=['py_sieg_antiga'],
     install_requires=['requests'],)
