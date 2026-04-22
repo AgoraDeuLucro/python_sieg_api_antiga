@@ -3,8 +3,8 @@ from setuptools import setup
 with open("README.md", "r") as arq:
     readme = arq.read()
 
-setup(name='py_sieg_antigo',
-    version='0.0.1',
+setup(name='py_sieg_antiga',
+    version='0.0.2',
     license='MIT License',
     author='Yuri Gomes',
     long_description=readme,
